@@ -154,8 +154,8 @@
   
 #### 官网
 
-[官网注册](https://www.fmyun.top/#/register?code=hBsk0gBt)
-备用链接：[备用注册](https://feimiaoyun.xyz/#/register?code=hBsk0gBt)
+[官网注册](https://feimiaoyun.xyz/#/register?code=hBsk0gBt)
+备用链接：[备用注册](https://www.fmyun.top/#/register?code=hBsk0gBt) 
 
  (过去半个月，所有在用的机场里，优化最稳定的，多倍节点刷视频流量会不够用，可以先买一个月，后续我找找别的替代)
 > 价格参考：￥9.9/月-100g，永久流量包100G / ¥25;
