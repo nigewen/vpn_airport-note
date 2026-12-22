@@ -182,7 +182,7 @@
 
 #### 官网
 
-[官网注册](https://5un4fv.alinode.top/index.php/#/register?code=CINLPDwi)
+[官网注册](https://main.fqrun.com/#/register?code=CINLPDwi)
 备用链接：[备用注册](https://main.fqlist.com/#/register?code=CINLPDwi)
 
 
